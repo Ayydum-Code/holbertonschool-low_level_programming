@@ -2,7 +2,7 @@
 #include <stdio.h>
 
 /**
-* * main - a function that prints numbers
+* main - a function that prints numbers
 * @argc: the arg counter
 * @argv: the array of strings
 *
