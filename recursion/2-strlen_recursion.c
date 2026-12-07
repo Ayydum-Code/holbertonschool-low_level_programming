@@ -1,8 +1,10 @@
 #include "main.h"
 
 /**
- * _print_rev_recursion- prints a string in reverse
+ * _strlen_recursion- returns the length of a string
  * @s: the string to print
+ *
+ * returns: the length of the string
  */
 int _strlen_recursion(char *s)
 {
